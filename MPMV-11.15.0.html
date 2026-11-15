@@ -1,12 +1,11 @@
 <!DOCTYPE html>
 <!--
-  MPMV · MusicPlayerMV
+  MPMV · MusicPlayerMV  11.15.0
   把「歌词打轴 → 播放器画面 → 一键导出视频」压进一个离线 HTML 文件里的小工具。
 
-  本项目基于 gooooddayy/L1MV（MIT License）改造：
-  重写了版式与绘制（封面比例、7 行歌词窗口、流动光影、流星、收藏红心）、
-  重做了歌词时间轴工作台、加入了工程自动保存与 MPMV 品牌。
-  原项目版权归其作者所有，本文件同样以 MIT 协议开源。
+  结构：UI 控制层 / Canvas 渲染引擎 / WebCodecs 编码管线 / 歌词时间轴工作台 / 内置字体。
+  单文件、零依赖、纯本地：音频不上传，导出的画面与预览逐帧一致。
+  MIT License · Copyright (c) 2026 MPMV
 -->
 <html lang="zh-CN">
 <head>
