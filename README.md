@@ -3,13 +3,13 @@
 **封面 + 一首歌 + 一段歌词 → 一个能直接发的播放器视频。** 一个离线网页，打开就能从打轴做到导出，不装软件、不上传音频。
 
 ![版本](https://img.shields.io/badge/版本-11.15.0-2f6fed)
-![许可](https://img.shields.io/badge/许可-MIT-3bd16f)
-![单文件](https://img.shields.io/badge/单文件-7.0_MB-8a5cf5)
-![离线](https://img.shields.io/badge/运行-纯离线-ff9f1c)
 ![隐私](https://img.shields.io/badge/隐私-音频不出本机-2ec4b6)
+![运行](https://img.shields.io/badge/运行-纯离线-ff9f1c)
 ![导出](https://img.shields.io/badge/导出-720P%20%7C%201080P%20%7C%202K-e63946)
 ![浏览器](https://img.shields.io/badge/浏览器-Chrome%20%7C%20Edge%2094%2B-f4b400)
-![平台](https://img.shields.io/badge/平台-Windows%20%7C%20macOS%20%7C%20Linux-6c757d)
+![单文件](https://img.shields.io/badge/单文件-7.0_MB-8a5cf5)
+![平台](https://img.shields.io/badge/平台-全平台-6c757d)
+![许可](https://img.shields.io/badge/许可-MIT-3bd16f)
 
 | 竖版 1080×1920 | 横版 1920×1080 |
 |:-:|:-:|
