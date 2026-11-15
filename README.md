@@ -2,7 +2,7 @@
 
 > 把「歌词打轴 → 播放器画面 → 一键导出视频」压进**一个离线 HTML 文件**里的小工具。
 
-自己做了一首歌，想发个「手机播放器 + 滚动歌词」的短视频，却卡在两件事上：没有顺手的歌词打轴软件，现成的播放器视频工具 UI 又太糙。MPMV 就是为这件事写的——打开一个网页，从头到尾做完。
+自己做了一首歌，想发个「手机播放器 + 滚动歌词」的短视频，却发现这件事被拆成了三段互不相通的手工活：一边打歌词时间轴，一边拼播放器画面，最后还要拿剪辑软件导出。MPMV 把这套流程收进一个网页里，打开就能从头做到尾。
 
 **直接用**：[打开 MPMV-11.15.0.html](https://gitcode.com/LLLAAAAA/MPMV/blob/main/MPMV-11.15.0.html) → 右上角「下载」 · [发布版本](https://gitcode.com/LLLAAAAA/MPMV/releases) · [仓库主页](https://gitcode.com/LLLAAAAA/MPMV)
 
@@ -81,9 +81,9 @@ screenshots/       # 效果图
 
 文件名、Git tag（`v11.15.0`）与 `softwareVersion` 字段三处始终一致。
 
-## 致谢
+## 反馈
 
-本项目基于 [gooooddayy/L1MV](https://github.com/gooooddayy/L1MV)（MIT）改造，重写了版式、绘制、歌词窗口与打轴工作台。原项目版权归原作者所有。
+用着不顺手、发现 bug、或者想要某个效果，都欢迎到 [Issues](https://gitcode.com/LLLAAAAA/MPMV/issues) 提。做这个工具本来就是为了少折腾，能省一步是一步。
 
 ## 许可证
 
