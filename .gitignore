@@ -1,0 +1,21 @@
+# 系统 / 编辑器
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# 项目私有数据（WorkBuddy 工作区）
+.workbuddy/
+
+# 本地备份和临时产物
+*.original.bak.html
+*.bak
+*.tmp
+out/
+dist/
+
+# 导出的视频不进仓库
+*.mp4
+*.mov
+
+# 依赖（这个项目其实没有）
+node_modules/
