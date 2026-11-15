@@ -2,7 +2,7 @@
 
 **封面 + 一首歌 + 一段歌词 → 一个能直接发的播放器视频。** 一个离线网页，打开就能从打轴做到导出，不装软件、不上传音频。
 
-![版本](https://img.shields.io/badge/版本-11.15.0-2f6fed)
+![版本](https://img.shields.io/badge/版本-11.15.1-2f6fed)
 ![隐私](https://img.shields.io/badge/隐私-音频不出本机-2ec4b6)
 ![运行](https://img.shields.io/badge/运行-纯离线-ff9f1c)
 ![导出](https://img.shields.io/badge/导出-720P%20%7C%201080P%20%7C%202K-e63946)
@@ -20,7 +20,7 @@
 
 ## 三步
 
-1. **[下载 MPMV-11.15.0.html](https://gitcode.com/LLLAAAAA/MPMV/blob/main/MPMV-11.15.0.html)**（点右上角「下载」），双击用 Chrome / Edge 打开
+1. **[下载 MPMV-11.15.1.html](https://gitcode.com/LLLAAAAA/MPMV/blob/main/MPMV-11.15.1.html)**（点右上角「下载」），双击用 Chrome / Edge 打开
 2. 拖入**封面**和 **MP3**，粘上歌词
 3. 点「时间轴」边听边按空格打点 → 「应用到播放器」→ 导出 MP4
 
