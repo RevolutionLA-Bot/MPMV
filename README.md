@@ -4,6 +4,12 @@
 
 自己做了一首歌，想发个「手机播放器 + 滚动歌词」的短视频，却卡在两件事上：没有顺手的歌词打轴软件，现成的播放器视频工具 UI 又太糙。MPMV 就是为这件事写的——打开一个网页，从头到尾做完。
 
+**直接用**：[下载 MPMV-v1.0.0.html](https://gitcode.com/LLLAAAAA/MPMV/releases/download/v1.0.0/MPMV-v1.0.0.html) · [全部发布版本](https://gitcode.com/LLLAAAAA/MPMV/releases) · [仓库主页](https://gitcode.com/LLLAAAAA/MPMV)
+
+```bash
+git clone https://gitcode.com/LLLAAAAA/MPMV.git
+```
+
 ![竖版效果](screenshots/portrait.png)
 
 ## 它解决什么
@@ -31,7 +37,7 @@
 
 ## 怎么用
 
-1. 下载 `MPMV-v1.0.0.html`，用 **Chrome / Edge 94+** 打开（双击即可，不需要服务器）
+1. 下载 [`MPMV-v1.0.0.html`](https://gitcode.com/LLLAAAAA/MPMV/releases/download/v1.0.0/MPMV-v1.0.0.html)，用 **Chrome / Edge 94+** 打开（双击即可，不需要服务器）
 2. 左侧「素材」放**封面图**和**MP3**
 3. 粘歌词 → 点「时间轴」，按空格逐句打点 → 「应用到播放器」
 4. 选横版/竖版、1080P/2K → 点「导出视频」
