@@ -1,17 +1,15 @@
-# 图片渲染测试
+# 图片渲染测试 2
 
-markdown 相对路径:
+## A: html + 绝对 blob?raw=true + width
 
-![md-rel](screenshots/portrait.jpg)
+<img src="https://gitcode.com/LLLAAAAA/MPMV/blob/main/screenshots/portrait.jpg?raw=true" width="300">
 
-html 相对路径:
+## B: 表格里放 markdown 相对路径
 
-<img src="screenshots/portrait.jpg" width="250">
+| 竖版 | 横版 |
+|:-:|:-:|
+| ![p](screenshots/portrait.jpg) | ![l](screenshots/landscape.jpg) |
 
-markdown 绝对路径 raw:
+## C: markdown 相对路径（对照组）
 
-![md-abs](https://gitcode.com/LLLAAAAA/MPMV/raw/main/screenshots/portrait.jpg)
-
-markdown 绝对路径 blob:
-
-![md-blob](https://gitcode.com/LLLAAAAA/MPMV/blob/main/screenshots/portrait.jpg?raw=true)
+![p](screenshots/portrait.jpg)
