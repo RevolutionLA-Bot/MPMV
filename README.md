@@ -4,7 +4,7 @@
 
 自己做了一首歌，想发个「手机播放器 + 滚动歌词」的短视频，却卡在两件事上：没有顺手的歌词打轴软件，现成的播放器视频工具 UI 又太糙。MPMV 就是为这件事写的——打开一个网页，从头到尾做完。
 
-**直接用**：[打开 MPMV-v1.0.0.html](https://gitcode.com/LLLAAAAA/MPMV/blob/main/MPMV-v1.0.0.html) → 右上角「下载」 · [发布版本](https://gitcode.com/LLLAAAAA/MPMV/releases) · [仓库主页](https://gitcode.com/LLLAAAAA/MPMV)
+**直接用**：[打开 MPMV-11.15.0.html](https://gitcode.com/LLLAAAAA/MPMV/blob/main/MPMV-11.15.0.html) → 右上角「下载」 · [发布版本](https://gitcode.com/LLLAAAAA/MPMV/releases) · [仓库主页](https://gitcode.com/LLLAAAAA/MPMV)
 
 ```bash
 git clone https://gitcode.com/LLLAAAAA/MPMV.git
@@ -37,7 +37,7 @@ git clone https://gitcode.com/LLLAAAAA/MPMV.git
 
 ## 怎么用
 
-1. 打开 [MPMV-v1.0.0.html](https://gitcode.com/LLLAAAAA/MPMV/blob/main/MPMV-v1.0.0.html)，点右上角「下载」拿到文件，用 **Chrome / Edge 94+** 打开（双击即可，不需要服务器）
+1. 打开 [MPMV-11.15.0.html](https://gitcode.com/LLLAAAAA/MPMV/blob/main/MPMV-11.15.0.html)，点右上角「下载」拿到文件，用 **Chrome / Edge 94+** 打开（双击即可，不需要服务器）
 2. 左侧「素材」放**封面图**和**MP3**
 3. 粘歌词 → 点「时间轴」，按空格逐句打点 → 「应用到播放器」
 4. 选横版/竖版、1080P/2K → 点「导出视频」
@@ -56,7 +56,7 @@ git clone https://gitcode.com/LLLAAAAA/MPMV.git
 ## 项目结构
 
 ```
-MPMV-v1.0.0.html   # 全部代码：UI + Canvas 渲染 + 编码 + 打轴工作台
+MPMV-11.15.0.html   # 全部代码：UI + Canvas 渲染 + 编码 + 打轴工作台
 screenshots/       # 效果图
 ```
 
@@ -68,6 +68,18 @@ screenshots/       # 效果图
 - **文字位图缓存**：`shadowBlur` 每帧都是真高斯模糊，是渲染里最贵的一项；把「整行 + 发光」栅格化一次后每帧只 `drawImage`
 - **确定性动效**：流星用 `(index, cycle)` 哈希生成参数，同一帧永远长一样——否则预览和导出会对不上，成片会闪
 - **低分辨率合成**：流动光影在 1/3 分辨率的画布上合成再放大，模糊感顺便就有了，成本只有全屏绘制的 1/9
+
+## 版本号规则
+
+采用 `月.日.序号`，跟着发布当天走：
+
+| 发布日 | 版本号 | 说明 |
+|---|---|---|
+| 2026-11-15，当天第一个版本 | `11.15.0` | 序号从 0 起 |
+| 2026-11-15，当天再发一版 | `11.15.1` | 同一天递增末位 |
+| 2026-11-16 | `11.16.0` | 换天归零 |
+
+文件名、Git tag（`v11.15.0`）与 `softwareVersion` 字段三处始终一致。
 
 ## 致谢
 
