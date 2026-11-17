@@ -15,9 +15,9 @@
 
 | 竖版 1080×1920 | 横版 1920×1080 |
 |:-:|:-:|
-| <img src="https://gitcode.com/LLLAAAAA/MPMV/blob/main/screenshots/portrait.jpg?raw=true" width="240"> | <img src="https://gitcode.com/LLLAAAAA/MPMV/blob/main/screenshots/landscape.jpg?raw=true" width="460"> |
+| <img src="screenshots/portrait.jpg" width="240"> | <img src="screenshots/landscape.jpg" width="460"> |
 
-<img src="https://gitcode.com/LLLAAAAA/MPMV/blob/main/screenshots/app-ui.jpg?raw=true" width="560">
+<img src="screenshots/app-ui.jpg" width="560">
 
 ## 三步
 
