@@ -6,6 +6,9 @@
 ![大小](https://img.shields.io/badge/单文件-约%207%20MB-1f8f4e)
 ![隐私](https://img.shields.io/badge/隐私-音频不出本机-2ec4b6)
 ![运行](https://img.shields.io/badge/运行-纯离线-ff9f1c)
+
+> 同步维护于 [GitCode](https://gitcode.com/LLLAAAAA/MPMV) 与 [GitHub](https://github.com/RevolutionLA-Bot/MPMV)，两边内容保持一致，欢迎在任一平台提 Issue / PR。
+
 ![导出](https://img.shields.io/badge/导出-720P%20%7C%201080P%20%7C%202K-e63946)
 
 ![浏览器](https://img.shields.io/badge/浏览器-Chrome%20%7C%20Edge%2094%2B-f4b400)
