@@ -65,6 +65,14 @@ Chrome / Edge 94+ 最佳；旧版 Chromium 自动退回兼容录制（慢一些�
 
 用着不顺手、发现 bug、想要某个效果，都欢迎到 [Issues](https://gitcode.com/LLLAAAAA/MPMV/issues) 提。
 
+## 找得到我 / Find me
+
+刘昂（RevolutionLA）—— 做本地优先的 AI 工具、开源硬件和昇腾部署。这个项目在 [GitHub](https://github.com/RevolutionLA-Bot/MPMV) 与 [GitCode](https://gitcode.com/LLLAAAAA/MPMV) 同步维护。
+
+[GitHub 主页](https://github.com/RevolutionLA-Bot) · [GitCode 主页](https://gitcode.com/LLLAAAAA) · [个人站](https://revolutionla-bot.github.io/) · 公众号《理工男的内心骄傲》
+
+有问题请开 Issue；想聊聊合作，欢迎邮件 [liuang0307@foxmail.com](mailto:liuang0307@foxmail.com)。
+
 ## 许可
 
 [MIT](LICENSE) · Copyright (c) 2026 MPMV
